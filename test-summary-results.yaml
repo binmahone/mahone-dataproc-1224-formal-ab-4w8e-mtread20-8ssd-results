@@ -1,0 +1,242 @@
+benchmark_metadata:
+  benchmark: nds
+  type: gpu
+  platform: dataproc
+  dataset: gs://nds-uscentral1/parquet_sf3k_decimal/
+  query_file: query_streams/nds/sf3k_query_0.sql
+  driver_type: n1-standard-16
+  worker_type: n1-standard-32
+  worker_count: 4
+
+query_status_results:
+  run_1:
+    Completed: 103
+  run_2:
+    Completed: 103
+  run_3:
+    Completed: 103
+
+benchmark_times:
+  run_1: 1020.0
+  run_2: 1037.0
+  run_3: 1040.0
+
+jar_info:
+  jar: /sata7/mahonem/ab-dataproc/mahone-dataproc-1223-formal-ab-v2/jars/rapids-4-spark_2.12-test-7c8356593.jar
+
+template_info:
+  export NDS_LISTENER_JAR=/tmp/nds-benchmark-listener-1.0-SNAPSHOT.jar
+  
+  export SPARK_CONF=("--master" "yarn"
+                     "--deploy-mode" "client"
+                     "--conf" "spark.driver.maxResultSize=2GB"
+                     "--conf" "spark.driver.memory=50G"
+                     "--conf" "spark.executor.cores=16"
+                     "--conf" "spark.executor.instances=8"
+                     "--conf" "spark.executor.resource.gpu.amount=1"
+                     "--conf" "spark.rapids.sql.batchSizeBytes=1GB"
+                     "--conf" "spark.locality.wait=0"
+                     "--conf" "spark.rapids.sql.concurrentGpuTasks=2"
+                     "--conf" "spark.task.resource.gpu.amount=0.0625"
+                     "--conf" "spark.executor.memory=16G"
+                     "--conf" "spark.sql.files.maxPartitionBytes=2gb"
+                     "--conf" "spark.rapids.memory.host.spillStorageSize=32G"
+                     "--conf" "spark.rapids.memory.pinnedPool.size=8g"
+                     "--conf" "spark.executor.memoryOverhead=16G"
+                     "--conf" "spark.scheduler.minRegisteredResourcesRatio=1.0"
+                     "--conf" "spark.rapids.filecache.enabled=true"
+                     "--conf" "spark.sql.adaptive.coalescePartitions.minPartitionSize=32mb"
+                     "--conf" "spark.sql.adaptive.advisoryPartitionSizeInBytes=160mb"
+                     "--conf" "spark.shuffle.manager=com.nvidia.spark.rapids.spark332.RapidsShuffleManager"
+                     "--conf" "spark.driver.extraClassPath=$SPARK_RAPIDS_PLUGIN_JAR"
+                     "--conf" "spark.executor.extraClassPath=$SPARK_RAPIDS_PLUGIN_JAR"
+                     "--conf" "spark.rapids.shuffle.multiThreaded.writer.threads=16"
+                     "--conf" "spark.rapids.shuffle.multiThreaded.reader.threads=16"
+                     "--conf" "spark.rapids.shuffle.mode=MULTITHREADED"
+                     "--conf" "spark.rapids.sql.multiThreadedRead.numThreads=20"
+                     "--conf" "spark.rapids.sql.metrics.level=DEBUG"
+                     "--files" "$SPARK_HOME/examples/src/main/scripts/getGpusResources.sh"
+                     "--jars" "$SPARK_RAPIDS_PLUGIN_JAR,$NDS_LISTENER_JAR")
+  
+  
+
+environment_variables:
+
+cluster_info:
+  clusterName: mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd
+  clusterUuid: de1dcfda-9b4b-426c-b43a-05ae837f46f1
+  config:
+    configBucket: mahrens-test
+    endpointConfig:
+      enableHttpPortAccess: true
+      httpPorts:
+        HDFS NameNode: https://qqoch63iq5dv7agifsxlko6qyy-dot-us-central1.dataproc.googleusercontent.com/hdfs/dfshealth.html
+        MapReduce Job History: https://qqoch63iq5dv7agifsxlko6qyy-dot-us-central1.dataproc.googleusercontent.com/jobhistory/
+        Spark History Server: https://qqoch63iq5dv7agifsxlko6qyy-dot-us-central1.dataproc.googleusercontent.com/sparkhistory/
+        Tez: https://qqoch63iq5dv7agifsxlko6qyy-dot-us-central1.dataproc.googleusercontent.com/apphistory/tez-ui/
+        YARN Application Timeline: https://qqoch63iq5dv7agifsxlko6qyy-dot-us-central1.dataproc.googleusercontent.com/apphistory/
+        YARN ResourceManager: https://qqoch63iq5dv7agifsxlko6qyy-dot-us-central1.dataproc.googleusercontent.com/yarn/
+    gceClusterConfig:
+      internalIpOnly: false
+      serviceAccountScopes:
+      - https://www.googleapis.com/auth/cloud-platform
+      shieldedInstanceConfig:
+        enableIntegrityMonitoring: false
+        enableSecureBoot: false
+        enableVtpm: false
+      subnetworkUri: https://www.googleapis.com/compute/v1/projects/rapids-spark/regions/us-central1/subnetworks/default
+      zoneUri: https://www.googleapis.com/compute/v1/projects/rapids-spark/zones/us-central1-b
+    initializationActions:
+    - executableFile: gs://pmatt-test/scripts/spark-rapids.sh
+      executionTimeout: 1200s
+    masterConfig:
+      diskConfig:
+        bootDiskSizeGb: 1000
+        bootDiskType: pd-standard
+      imageUri: https://www.googleapis.com/compute/v1/projects/cloud-dataproc/global/images/dataproc-2-1-ubu20-20251203-232952-rc01
+      instanceNames:
+      - mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd-m
+      machineTypeUri: https://www.googleapis.com/compute/v1/projects/rapids-spark/zones/us-central1-b/machineTypes/n1-standard-16
+      minCpuPlatform: AUTOMATIC
+      numInstances: 1
+      preemptibility: NON_PREEMPTIBLE
+    softwareConfig:
+      imageVersion: 2.1.104-ubuntu20
+      optionalComponents:
+      - PIG
+      properties:
+        capacity-scheduler:yarn.scheduler.capacity.root.default.ordering-policy: fair
+        core:fs.gs.block.size: '134217728'
+        core:fs.gs.metadata.cache.enable: 'false'
+        core:hadoop.ssl.enabled.protocols: TLSv1,TLSv1.1,TLSv1.2
+        distcp:mapreduce.map.java.opts: -Xmx768m
+        distcp:mapreduce.map.memory.mb: '1024'
+        distcp:mapreduce.reduce.java.opts: -Xmx768m
+        distcp:mapreduce.reduce.memory.mb: '1024'
+        hadoop-env:HADOOP_DATANODE_OPTS: -Xmx512m
+        hdfs:dfs.datanode.address: 0.0.0.0:9866
+        hdfs:dfs.datanode.http.address: 0.0.0.0:9864
+        hdfs:dfs.datanode.https.address: 0.0.0.0:9865
+        hdfs:dfs.datanode.ipc.address: 0.0.0.0:9867
+        hdfs:dfs.namenode.handler.count: '40'
+        hdfs:dfs.namenode.http-address: 0.0.0.0:9870
+        hdfs:dfs.namenode.https-address: 0.0.0.0:9871
+        hdfs:dfs.namenode.lifeline.rpc-address: mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd-m:8050
+        hdfs:dfs.namenode.secondary.http-address: 0.0.0.0:9868
+        hdfs:dfs.namenode.secondary.https-address: 0.0.0.0:9869
+        hdfs:dfs.namenode.service.handler.count: '20'
+        hdfs:dfs.namenode.servicerpc-address: mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd-m:8051
+        mapred-env:HADOOP_JOB_HISTORYSERVER_HEAPSIZE: '4000'
+        mapred:mapreduce.job.maps: '381'
+        mapred:mapreduce.job.reduce.slowstart.completedmaps: '0.95'
+        mapred:mapreduce.job.reduces: '127'
+        mapred:mapreduce.jobhistory.recovery.store.class: org.apache.hadoop.mapreduce.v2.hs.HistoryServerLeveldbStateStoreService
+        mapred:mapreduce.map.cpu.vcores: '1'
+        mapred:mapreduce.map.java.opts: -Xmx2941m
+        mapred:mapreduce.map.memory.mb: '3677'
+        mapred:mapreduce.reduce.cpu.vcores: '1'
+        mapred:mapreduce.reduce.java.opts: -Xmx2941m
+        mapred:mapreduce.reduce.memory.mb: '3677'
+        mapred:mapreduce.task.io.sort.mb: '256'
+        mapred:yarn.app.mapreduce.am.command-opts: -Xmx2941m
+        mapred:yarn.app.mapreduce.am.resource.cpu-vcores: '1'
+        mapred:yarn.app.mapreduce.am.resource.mb: '3677'
+        spark-env:SPARK_DAEMON_MEMORY: 4000m
+        spark:spark.driver.maxResultSize: 7680m
+        spark:spark.driver.memory: 15360m
+        spark:spark.executor.cores: '8'
+        spark:spark.executor.instances: '2'
+        spark:spark.executor.memory: 26742m
+        spark:spark.executorEnv.OPENBLAS_NUM_THREADS: '1'
+        spark:spark.plugins.defaultList: com.google.cloud.dataproc.DataprocSparkPlugin
+        spark:spark.scheduler.mode: FAIR
+        spark:spark.sql.cbo.enabled: 'true'
+        spark:spark.sql.optimizer.runtime.bloomFilter.join.pattern.enabled: 'true'
+        spark:spark.ui.port: '0'
+        spark:spark.yarn.am.memory: 640m
+        yarn-env:YARN_NODEMANAGER_HEAPSIZE: '4000'
+        yarn-env:YARN_RESOURCEMANAGER_HEAPSIZE: '4000'
+        yarn-env:YARN_TIMELINESERVER_HEAPSIZE: '4000'
+        yarn:yarn.nodemanager.address: 0.0.0.0:8026
+        yarn:yarn.nodemanager.resource.cpu-vcores: '32'
+        yarn:yarn.nodemanager.resource.memory-mb: '117664'
+        yarn:yarn.resourcemanager.decommissioning-nodes-watcher.decommission-if-no-shuffle-data: 'true'
+        yarn:yarn.resourcemanager.nodemanager-graceful-decommission-timeout-secs: '86400'
+        yarn:yarn.scheduler.maximum-allocation-mb: '117664'
+        yarn:yarn.scheduler.minimum-allocation-mb: '1'
+    tempBucket: dataproc-temp-us-central1-1025407039067-szilpert
+    workerConfig:
+      accelerators:
+      - acceleratorCount: 2
+        acceleratorTypeUri: https://www.googleapis.com/compute/beta/projects/rapids-spark/zones/us-central1-b/acceleratorTypes/nvidia-tesla-t4
+      diskConfig:
+        bootDiskSizeGb: 1000
+        bootDiskType: pd-standard
+        localSsdInterface: NVME
+        numLocalSsds: 8
+      imageUri: https://www.googleapis.com/compute/v1/projects/cloud-dataproc/global/images/dataproc-2-1-ubu20-20251203-232952-rc01
+      instanceNames:
+      - mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd-w-0
+      - mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd-w-1
+      - mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd-w-2
+      - mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd-w-3
+      machineTypeUri: https://www.googleapis.com/compute/v1/projects/rapids-spark/zones/us-central1-b/machineTypes/n1-standard-32
+      minCpuPlatform: Intel Skylake
+      numInstances: 4
+      preemptibility: NON_PREEMPTIBLE
+  labels:
+    goog-dataproc-autozone: enabled
+    goog-dataproc-cluster-name: mahone-dataproc-1224-formal-ab-4w8e-mtread20-8ssd
+    goog-dataproc-cluster-uuid: de1dcfda-9b4b-426c-b43a-05ae837f46f1
+    goog-dataproc-drz-resource-uuid: cluster-de1dcfda-9b4b-426c-b43a-05ae837f46f1
+    goog-dataproc-location: us-central1
+  metrics:
+    hdfsMetrics:
+      dfs-blocks-corrupt: '0'
+      dfs-blocks-default-replication-factor: '2'
+      dfs-blocks-missing: '0'
+      dfs-blocks-missing-repl-one: '0'
+      dfs-blocks-pending-deletion: '0'
+      dfs-blocks-under-replication: '0'
+      dfs-capacity-present: '11991935418451'
+      dfs-capacity-remaining: '11991934140416'
+      dfs-capacity-total: '12646040469504'
+      dfs-capacity-used: '1278035'
+      dfs-nodes-decommissioned: '0'
+      dfs-nodes-decommissioning: '0'
+      dfs-nodes-running: '4'
+    yarnMetrics:
+      yarn-apps-completed: '3'
+      yarn-apps-failed: '0'
+      yarn-apps-killed: '0'
+      yarn-apps-pending: '0'
+      yarn-apps-running: '0'
+      yarn-apps-submitted: '3'
+      yarn-containers-allocated: '0'
+      yarn-containers-pending: '0'
+      yarn-containers-reserved: '0'
+      yarn-memory-mb-allocated: '0'
+      yarn-memory-mb-available: '470656'
+      yarn-memory-mb-pending: '0'
+      yarn-memory-mb-reserved: '0'
+      yarn-memory-mb-total: '470656'
+      yarn-nodes-active: '4'
+      yarn-nodes-decommissioned: '0'
+      yarn-nodes-decommissioning: '0'
+      yarn-nodes-lost: '0'
+      yarn-nodes-new: '0'
+      yarn-nodes-rebooted: '0'
+      yarn-nodes-shutdown: '0'
+      yarn-nodes-unhealthy: '0'
+      yarn-vcores-allocated: '0'
+      yarn-vcores-available: '128'
+      yarn-vcores-pending: '0'
+      yarn-vcores-reserved: '0'
+      yarn-vcores-total: '128'
+  projectId: rapids-spark
+  status:
+    state: RUNNING
+    stateStartTime: '2025-12-24T07:32:43.760258Z'
+  statusHistory:
+  - state: CREATING
+    stateStartTime: '2025-12-24T07:21:02.939357Z'

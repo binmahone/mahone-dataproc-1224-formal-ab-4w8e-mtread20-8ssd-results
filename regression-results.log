@@ -1,0 +1,325 @@
+Regression alerts
+-----------------
+--------------------------------------------------------------------
+Name = query10
+Means = 24409.0, 14677.0
+Time diff = 9732.0
+Speedup = 1.6630782857532194
+T-Test (test statistic, p value, df) = 6.095398510213808, 0.025875009062268466, 2.0
+T-Test Confidence Interval = 2862.3234242622048, 16601.676575737794
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query11
+Means = 18487.0, 15643.0
+Time diff = 2844.0
+Speedup = 1.1818065588442115
+T-Test (test statistic, p value, df) = 7.221670913893431, 0.018640083993586822, 2.0
+T-Test Confidence Interval = 1149.5522040315996, 4538.447795968401
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query14_part2
+Means = 17661.5, 15629.0
+Time diff = 2032.5
+Speedup = 1.130046708042741
+T-Test (test statistic, p value, df) = 4.942136921141941, 0.03858786832947384, 2.0
+T-Test Confidence Interval = 262.993850606078, 3802.006149393922
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query22
+Means = 4137.0, 3527.5
+Time diff = 609.5
+Speedup = 1.172785258681786
+T-Test (test statistic, p value, df) = 8.801730827790744, 0.012663472846401635, 2.0
+T-Test Confidence Interval = 311.5510067781697, 907.4489932218303
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query23_part1
+Means = 55473.5, 47037.5
+Time diff = 8436.0
+Speedup = 1.1793462662769068
+T-Test (test statistic, p value, df) = 7.750774755404831, 0.01624156649025708, 2.0
+T-Test Confidence Interval = 3752.961262175034, 13119.038737824965
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query30
+Means = 3819.5, 3316.5
+Time diff = 503.0
+Speedup = 1.1516659128599427
+T-Test (test statistic, p value, df) = 5.326256494133209, 0.0334890648547201, 2.0
+T-Test Confidence Interval = 96.66689805099873, 909.3331019490013
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query35
+Means = 3793.5, 3006.0
+Time diff = 787.5
+Speedup = 1.2619760479041917
+T-Test (test statistic, p value, df) = 5.887325984362855, 0.027659766362264873, 2.0
+T-Test Confidence Interval = 211.96892975938908, 1363.031070240611
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query38
+Means = 6212.5, 5370.5
+Time diff = 842.0
+Speedup = 1.1567824224932501
+T-Test (test statistic, p value, df) = 10.933681945881048, 0.008261504580158804, 2.0
+T-Test Confidence Interval = 510.6538335085785, 1173.3461664914216
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query50
+Means = 46354.0, 32556.0
+Time diff = 13798.0
+Speedup = 1.4238235655485931
+T-Test (test statistic, p value, df) = 15.607598694013838, 0.004080032033175347, 2.0
+T-Test Confidence Interval = 9994.21163202271, 17601.78836797729
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query64
+Means = 76678.5, 63965.5
+Time diff = 12713.0
+Speedup = 1.1987477624657041
+T-Test (test statistic, p value, df) = 13.313198779471193, 0.005594722994782239, 2.0
+T-Test Confidence Interval = 8604.323711250127, 16821.676288749873
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = query93
+Means = 76923.0, 56027.0
+Time diff = 20896.0
+Speedup = 1.3729630356792262
+T-Test (test statistic, p value, df) = 9.547848351367602, 0.010792295265687911, 2.0
+T-Test Confidence Interval = 11479.403911431791, 30312.596088568207
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+--------------------------------------------------------------------
+Name = benchmark
+Means = 1137500.0, 1038500.0
+Time diff = 99000.0
+Speedup = 1.0953298025999036
+T-Test (test statistic, p value, df) = 17.365748782279177, 0.0032995851270523633, 2.0
+T-Test Confidence Interval = 74471.10547432367, 123528.89452567633
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+
+Speedup results
+-----------------
+query1: Previous (3678.5 ms) vs Current (3765.5 ms) Diff -87 E2E 0.98x
+query2: Previous (5120.5 ms) vs Current (5080.5 ms) Diff 40 E2E 1.01x
+query3: Previous (2528.0 ms) vs Current (1494.0 ms) Diff 1034 E2E 1.69x
+query4: Previous (44435.0 ms) vs Current (43264.5 ms) Diff 1170 E2E 1.03x
+query5: Previous (7549.0 ms) vs Current (6569.0 ms) Diff 980 E2E 1.15x
+query6: Previous (1470.5 ms) vs Current (1377.0 ms) Diff 93 E2E 1.07x
+query7: Previous (7215.0 ms) vs Current (6563.5 ms) Diff 651 E2E 1.10x
+query8: Previous (2031.0 ms) vs Current (1932.5 ms) Diff 98 E2E 1.05x
+query9: Previous (9452.5 ms) vs Current (9598.5 ms) Diff -146 E2E 0.98x
+query10: Previous (24409.0 ms) vs Current (14677.0 ms) Diff 9732 E2E 1.66x
+--------------------------------------------------------------------
+Name = query10
+Means = 24409.0, 14677.0
+Time diff = 9732.0
+Speedup = 1.6630782857532194
+T-Test (test statistic, p value, df) = 6.095398510213808, 0.025875009062268466, 2.0
+T-Test Confidence Interval = 2862.3234242622048, 16601.676575737794
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query11: Previous (18487.0 ms) vs Current (15643.0 ms) Diff 2844 E2E 1.18x
+--------------------------------------------------------------------
+Name = query11
+Means = 18487.0, 15643.0
+Time diff = 2844.0
+Speedup = 1.1818065588442115
+T-Test (test statistic, p value, df) = 7.221670913893431, 0.018640083993586822, 2.0
+T-Test Confidence Interval = 1149.5522040315996, 4538.447795968401
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query12: Previous (1177.0 ms) vs Current (1032.5 ms) Diff 144 E2E 1.14x
+query13: Previous (4695.5 ms) vs Current (5259.5 ms) Diff -564 E2E 0.89x
+query14_part1: Previous (21060.5 ms) vs Current (19827.5 ms) Diff 1233 E2E 1.06x
+query14_part2: Previous (17661.5 ms) vs Current (15629.0 ms) Diff 2032 E2E 1.13x
+--------------------------------------------------------------------
+Name = query14_part2
+Means = 17661.5, 15629.0
+Time diff = 2032.5
+Speedup = 1.130046708042741
+T-Test (test statistic, p value, df) = 4.942136921141941, 0.03858786832947384, 2.0
+T-Test Confidence Interval = 262.993850606078, 3802.006149393922
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query15: Previous (2288.5 ms) vs Current (2014.5 ms) Diff 274 E2E 1.14x
+query16: Previous (5480.5 ms) vs Current (2945.0 ms) Diff 2535 E2E 1.86x
+query17: Previous (4751.0 ms) vs Current (4136.5 ms) Diff 614 E2E 1.15x
+query18: Previous (6241.0 ms) vs Current (5528.0 ms) Diff 713 E2E 1.13x
+query19: Previous (2210.0 ms) vs Current (2062.0 ms) Diff 148 E2E 1.07x
+query20: Previous (1666.5 ms) vs Current (1282.0 ms) Diff 384 E2E 1.30x
+query21: Previous (1186.0 ms) vs Current (1501.5 ms) Diff -315 E2E 0.79x
+query22: Previous (4137.0 ms) vs Current (3527.5 ms) Diff 609 E2E 1.17x
+--------------------------------------------------------------------
+Name = query22
+Means = 4137.0, 3527.5
+Time diff = 609.5
+Speedup = 1.172785258681786
+T-Test (test statistic, p value, df) = 8.801730827790744, 0.012663472846401635, 2.0
+T-Test Confidence Interval = 311.5510067781697, 907.4489932218303
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query23_part1: Previous (55473.5 ms) vs Current (47037.5 ms) Diff 8436 E2E 1.18x
+--------------------------------------------------------------------
+Name = query23_part1
+Means = 55473.5, 47037.5
+Time diff = 8436.0
+Speedup = 1.1793462662769068
+T-Test (test statistic, p value, df) = 7.750774755404831, 0.01624156649025708, 2.0
+T-Test Confidence Interval = 3752.961262175034, 13119.038737824965
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query23_part2: Previous (66110.5 ms) vs Current (60896.0 ms) Diff 5214 E2E 1.09x
+query24_part1: Previous (28084.0 ms) vs Current (31374.5 ms) Diff -3290 E2E 0.90x
+query24_part2: Previous (22582.0 ms) vs Current (24493.5 ms) Diff -1911 E2E 0.92x
+query25: Previous (3704.0 ms) vs Current (3245.5 ms) Diff 458 E2E 1.14x
+query26: Previous (2631.5 ms) vs Current (2465.5 ms) Diff 166 E2E 1.07x
+query27: Previous (3574.5 ms) vs Current (3967.5 ms) Diff -393 E2E 0.90x
+query28: Previous (27795.5 ms) vs Current (28624.0 ms) Diff -828 E2E 0.97x
+query29: Previous (8442.5 ms) vs Current (7753.5 ms) Diff 689 E2E 1.09x
+query30: Previous (3819.5 ms) vs Current (3316.5 ms) Diff 503 E2E 1.15x
+--------------------------------------------------------------------
+Name = query30
+Means = 3819.5, 3316.5
+Time diff = 503.0
+Speedup = 1.1516659128599427
+T-Test (test statistic, p value, df) = 5.326256494133209, 0.0334890648547201, 2.0
+T-Test Confidence Interval = 96.66689805099873, 909.3331019490013
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query31: Previous (6116.0 ms) vs Current (5491.5 ms) Diff 624 E2E 1.11x
+query32: Previous (2017.5 ms) vs Current (1956.0 ms) Diff 61 E2E 1.03x
+query33: Previous (2293.5 ms) vs Current (2079.5 ms) Diff 214 E2E 1.10x
+query34: Previous (4074.5 ms) vs Current (4236.0 ms) Diff -161 E2E 0.96x
+query35: Previous (3793.5 ms) vs Current (3006.0 ms) Diff 787 E2E 1.26x
+--------------------------------------------------------------------
+Name = query35
+Means = 3793.5, 3006.0
+Time diff = 787.5
+Speedup = 1.2619760479041917
+T-Test (test statistic, p value, df) = 5.887325984362855, 0.027659766362264873, 2.0
+T-Test Confidence Interval = 211.96892975938908, 1363.031070240611
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query36: Previous (4449.0 ms) vs Current (4178.0 ms) Diff 271 E2E 1.06x
+query37: Previous (4166.5 ms) vs Current (4500.5 ms) Diff -334 E2E 0.93x
+query38: Previous (6212.5 ms) vs Current (5370.5 ms) Diff 842 E2E 1.16x
+--------------------------------------------------------------------
+Name = query38
+Means = 6212.5, 5370.5
+Time diff = 842.0
+Speedup = 1.1567824224932501
+T-Test (test statistic, p value, df) = 10.933681945881048, 0.008261504580158804, 2.0
+T-Test Confidence Interval = 510.6538335085785, 1173.3461664914216
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query39_part1: Previous (5259.5 ms) vs Current (4734.0 ms) Diff 525 E2E 1.11x
+query39_part2: Previous (4155.0 ms) vs Current (3164.5 ms) Diff 990 E2E 1.31x
+query40: Previous (4236.5 ms) vs Current (4417.5 ms) Diff -181 E2E 0.96x
+query41: Previous (795.5 ms) vs Current (798.5 ms) Diff -3 E2E 1.00x
+query42: Previous (937.5 ms) vs Current (1091.5 ms) Diff -154 E2E 0.86x
+query43: Previous (2107.5 ms) vs Current (2104.0 ms) Diff 3 E2E 1.00x
+query44: Previous (2956.5 ms) vs Current (2963.5 ms) Diff -7 E2E 1.00x
+query45: Previous (2474.5 ms) vs Current (2106.0 ms) Diff 368 E2E 1.17x
+query46: Previous (4300.5 ms) vs Current (4183.5 ms) Diff 117 E2E 1.03x
+query47: Previous (5455.0 ms) vs Current (6148.5 ms) Diff -693 E2E 0.89x
+query48: Previous (2565.0 ms) vs Current (2711.5 ms) Diff -146 E2E 0.95x
+query49: Previous (7964.0 ms) vs Current (6950.5 ms) Diff 1013 E2E 1.15x
+query50: Previous (46354.0 ms) vs Current (32556.0 ms) Diff 13798 E2E 1.42x
+--------------------------------------------------------------------
+Name = query50
+Means = 46354.0, 32556.0
+Time diff = 13798.0
+Speedup = 1.4238235655485931
+T-Test (test statistic, p value, df) = 15.607598694013838, 0.004080032033175347, 2.0
+T-Test Confidence Interval = 9994.21163202271, 17601.78836797729
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query51: Previous (4377.5 ms) vs Current (4112.5 ms) Diff 265 E2E 1.06x
+query52: Previous (1213.5 ms) vs Current (1203.0 ms) Diff 10 E2E 1.01x
+query53: Previous (2682.0 ms) vs Current (2598.0 ms) Diff 84 E2E 1.03x
+query54: Previous (2973.5 ms) vs Current (2711.5 ms) Diff 262 E2E 1.10x
+query55: Previous (1104.0 ms) vs Current (1025.5 ms) Diff 78 E2E 1.08x
+query56: Previous (1837.0 ms) vs Current (1782.0 ms) Diff 55 E2E 1.03x
+query57: Previous (3902.5 ms) vs Current (4065.5 ms) Diff -163 E2E 0.96x
+query58: Previous (2057.0 ms) vs Current (2184.0 ms) Diff -127 E2E 0.94x
+query59: Previous (6859.5 ms) vs Current (6762.0 ms) Diff 97 E2E 1.01x
+query60: Previous (3229.0 ms) vs Current (2435.0 ms) Diff 794 E2E 1.33x
+query61: Previous (2790.0 ms) vs Current (2458.0 ms) Diff 332 E2E 1.14x
+query62: Previous (4507.5 ms) vs Current (4162.0 ms) Diff 345 E2E 1.08x
+query63: Previous (3482.0 ms) vs Current (6187.5 ms) Diff -2705 E2E 0.56x
+query64: Previous (76678.5 ms) vs Current (63965.5 ms) Diff 12713 E2E 1.20x
+--------------------------------------------------------------------
+Name = query64
+Means = 76678.5, 63965.5
+Time diff = 12713.0
+Speedup = 1.1987477624657041
+T-Test (test statistic, p value, df) = 13.313198779471193, 0.005594722994782239, 2.0
+T-Test Confidence Interval = 8604.323711250127, 16821.676288749873
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query65: Previous (12764.5 ms) vs Current (11508.5 ms) Diff 1256 E2E 1.11x
+query66: Previous (6764.0 ms) vs Current (5646.5 ms) Diff 1117 E2E 1.20x
+query67: Previous (90343.0 ms) vs Current (91179.0 ms) Diff -836 E2E 0.99x
+query68: Previous (3467.5 ms) vs Current (3131.0 ms) Diff 336 E2E 1.11x
+query69: Previous (3257.5 ms) vs Current (3389.0 ms) Diff -131 E2E 0.96x
+query70: Previous (4967.5 ms) vs Current (4802.5 ms) Diff 165 E2E 1.03x
+query71: Previous (6405.0 ms) vs Current (5904.5 ms) Diff 500 E2E 1.08x
+query72: Previous (10313.5 ms) vs Current (9014.0 ms) Diff 1299 E2E 1.14x
+query73: Previous (1826.5 ms) vs Current (1790.0 ms) Diff 36 E2E 1.02x
+query74: Previous (10018.5 ms) vs Current (9781.0 ms) Diff 237 E2E 1.02x
+query75: Previous (30718.0 ms) vs Current (28862.5 ms) Diff 1855 E2E 1.06x
+query76: Previous (14906.0 ms) vs Current (15248.0 ms) Diff -342 E2E 0.98x
+query77: Previous (2282.5 ms) vs Current (2551.0 ms) Diff -268 E2E 0.89x
+query78: Previous (39590.0 ms) vs Current (37662.0 ms) Diff 1928 E2E 1.05x
+query79: Previous (3489.0 ms) vs Current (2719.5 ms) Diff 769 E2E 1.28x
+query80: Previous (12547.0 ms) vs Current (11873.5 ms) Diff 673 E2E 1.06x
+query81: Previous (5426.0 ms) vs Current (4766.5 ms) Diff 659 E2E 1.14x
+query82: Previous (8237.0 ms) vs Current (8849.0 ms) Diff -612 E2E 0.93x
+query83: Previous (1623.5 ms) vs Current (1558.0 ms) Diff 65 E2E 1.04x
+query84: Previous (3308.5 ms) vs Current (3350.0 ms) Diff -41 E2E 0.99x
+query85: Previous (5194.0 ms) vs Current (4587.0 ms) Diff 607 E2E 1.13x
+query86: Previous (2579.0 ms) vs Current (2154.5 ms) Diff 424 E2E 1.20x
+query87: Previous (5993.0 ms) vs Current (6078.0 ms) Diff -85 E2E 0.99x
+query88: Previous (17592.0 ms) vs Current (17453.0 ms) Diff 139 E2E 1.01x
+query89: Previous (4190.5 ms) vs Current (3114.5 ms) Diff 1076 E2E 1.35x
+query90: Previous (4569.5 ms) vs Current (4558.5 ms) Diff 11 E2E 1.00x
+query91: Previous (1823.5 ms) vs Current (1937.0 ms) Diff -113 E2E 0.94x
+query92: Previous (1387.0 ms) vs Current (1342.0 ms) Diff 45 E2E 1.03x
+query93: Previous (76923.0 ms) vs Current (56027.0 ms) Diff 20896 E2E 1.37x
+--------------------------------------------------------------------
+Name = query93
+Means = 76923.0, 56027.0
+Time diff = 20896.0
+Speedup = 1.3729630356792262
+T-Test (test statistic, p value, df) = 9.547848351367602, 0.010792295265687911, 2.0
+T-Test Confidence Interval = 11479.403911431791, 30312.596088568207
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
+query94: Previous (23754.5 ms) vs Current (21113.0 ms) Diff 2641 E2E 1.13x
+query95: Previous (25631.5 ms) vs Current (23647.0 ms) Diff 1984 E2E 1.08x
+query96: Previous (12615.5 ms) vs Current (12340.0 ms) Diff 275 E2E 1.02x
+query97: Previous (8203.0 ms) vs Current (8178.5 ms) Diff 24 E2E 1.00x
+query98: Previous (3385.5 ms) vs Current (3658.5 ms) Diff -273 E2E 0.93x
+query99: Previous (7242.0 ms) vs Current (7411.0 ms) Diff -169 E2E 0.98x
+benchmark: Previous (1137500.0 ms) vs Current (1038500.0 ms) Diff 99000 E2E 1.10x
+--------------------------------------------------------------------
+Name = benchmark
+Means = 1137500.0, 1038500.0
+Time diff = 99000.0
+Speedup = 1.0953298025999036
+T-Test (test statistic, p value, df) = 17.365748782279177, 0.0032995851270523633, 2.0
+T-Test Confidence Interval = 74471.10547432367, 123528.89452567633
+ALERT: significant change has been detected (p-value < 0.05)
+ALERT: improvement in performance has been observed
